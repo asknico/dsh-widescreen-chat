@@ -1,0 +1,111 @@
+name: 📋 问题报告 / Issue Report
+description: 报告 Bug、功能请求或建议（中英双语）| Report a bug, feature request or suggestion (bilingual)
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 🙏 感谢反馈 / Thanks for reporting!
+        请尽量完整填写以下信息，能显著加快定位与处理速度。只改对话宽度相关的问题请附上安装前后或问题截图。
+        Please fill out the following fields as completely as possible. For width/layout issues, screenshots help a lot.
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: 提交前确认 / Pre-submit checklist
+      description: 请逐项确认 | Please confirm each item
+      options:
+        - label: 我已搜索现有 issue，确认没有完全相同的条目 / I searched existing issues and confirmed there is no exact duplicate
+          required: true
+        - label: 我已确认正在使用最新版本 / I confirmed I am on the latest version
+          required: false
+        - label: 我已关闭插件复测，确认问题只在启用时出现 / I retested with the plugin turned off and the issue only happens while it is enabled
+          required: false
+
+  - type: dropdown
+    id: environment-type
+    attributes:
+      label: 运行环境 / Environment
+      description: 你使用的是哪种运行方式？| Which runtime are you using?
+      multiple: false
+      options:
+        - DSH Desktop（桌面端）
+        - DSH Web（浏览器访问）/ DSH Web (browser access)
+        - 其他 / 不确定 (Other / Not sure)
+    validations:
+      required: true
+
+  - type: input
+    id: dsh-version
+    attributes:
+      label: DSH 版本 / DSH version
+      description: |
+        例：0.3.0-rc.4。可在 DSH 的关于页或设置中查看。
+        Example: 0.3.0-rc.4. See DSH's About/Settings page.
+      placeholder: "0.3.0-rc.4"
+    validations:
+      required: true
+
+  - type: input
+    id: plugin-version
+    attributes:
+      label: 插件版本 / Plugin version
+      description: dsh-widescreen-chat 的版本号（见 package.json 或插件页）| The dsh-widescreen-chat version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: os-runtime
+    attributes:
+      label: 系统与浏览器 / OS and browser
+      description: Windows / macOS / Linux，以及浏览器或桌面端版本 | OS and browser or desktop build
+      placeholder: "Windows 11 + DSH Desktop 0.3.0-rc.4"
+    validations:
+      required: true
+
+  - type: input
+    id: window-size
+    attributes:
+      label: 窗口尺寸 / Window size
+      description: 窗口宽度（px）或屏幕分辨率、是否最大化/分屏 | Window width (px), screen size, maximized or snapped
+      placeholder: "如 1920×1048 最大化；或 1440px 宽窗口"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 类别 / Category
+      description: 请选择本 issue 的类型 | Please choose the type of this issue
+      multiple: false
+      options:
+        - 🐛 Bug（功能异常 / Something is broken）
+        - ✨ 功能请求（新功能 / Feature request）
+        - 💡 建议（体验改进 / Suggestion & improvement）
+        - 📚 文档（Documentation / README / translations）
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 描述 / Description
+      description: |
+        请详细描述：现象、期望行为、（Bug 必填）复现步骤、截图/日志等。
+        Describe in detail: what happened, expected behavior, reproduction steps (required for bugs), screenshots/logs, etc.
+      placeholder: |
+        现象 / What happened:
+        期望行为 / Expected behavior:
+        复现步骤（Bug 必填）/ Steps to reproduce (required for bugs):
+        截图或日志 / Screenshots or logs:
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: 补充信息 / Additional context
+      description: 其他有助于定位的信息（可选），如是否改过 CONTENT_SHARE、是否使用第三方主题 | Anything else that may help (optional)
+      placeholder: "如修改过 CONTENT_SHARE、同时安装的其他插件、宿主报错等 / e.g. changes to CONTENT_SHARE, other plugins, host errors"
+    validations:
+      required: false

@@ -1,0 +1,45 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & runtime
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.pid
+*.seed
+*.pid.lock
+
+# Dependencies & package manager caches
+node_modules/
+.pnpm-store/
+.npm/
+.npm-cache-tmp/
+.npmrc
+
+# Build & package artifacts
+lib/
+dist/
+*.tgz
+*.tsbuildinfo
+.eslintcache
+.vite/
+
+# Test & coverage outputs
+coverage/
+*.lcov
+playwright-report/
+test-results/
+
+# Editors
+.vscode/
+.idea/
+
+# Local scratch, environment & throwaway screenshots
+.tmp-*
+.local/
+.env
+.env.*
+!.env.example
