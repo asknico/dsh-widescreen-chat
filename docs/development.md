@@ -14,7 +14,7 @@
 dsh-widescreen-chat/
 ├─ client.js                 # 客户端入口：通过 ctx.effect 注入/清理样式
 ├─ index.js                  # 宿主入口：仅 export function apply() {}
-├─ cordis.patch.yml          # bundle 补丁：插入 widescreen-chat 行
+├─ cordis.patch.yml          # bundle 补丁：插入 dsh-widescreen-chat 行
 ├─ locale/{en,zh}.json       # 插件标题、描述与 detail 文档路径
 ├─ docs/
 │  ├─ DETAIL.md              # 插件详情页（英文，单图）

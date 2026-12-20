@@ -25,7 +25,7 @@
   </p>
 </div>
 
-> **想回到原来的宽度？** 在「插件」页关闭 **宽屏对话** 即可。你之前拖出来的宽度会被保留，并在关闭后重新生效。
+> **想回到原来的宽度？** 在「插件」页关闭 **dsh-widescreen-chat** 即可。你之前拖出来的宽度会被保留，并在关闭后重新生效。
 
 ## 安装前后对比
 
@@ -57,7 +57,7 @@ Web / CLI profile：
 dsh plugin --profile web add dsh-widescreen-chat
 ```
 
-在 DSH 桌面端，请在 **插件** 页安装 **宽屏对话**（桌面端 profile 由应用管理）。如果使用其他 CLI profile，把 `web` 换成对应名称即可。
+在 DSH 桌面端，请在 **插件** 页安装 **dsh-widescreen-chat**（桌面端 profile 由应用管理）。如果使用其他 CLI profile，把 `web` 换成对应名称即可。
 
 安装后**刷新页面**（`Ctrl+R`）；若正文没变化，完整重启一次应用——宿主插件行在启动时加载。
 
@@ -89,7 +89,7 @@ column × 1.0
 | --- | --- |
 | `client.js` | 客户端入口——通过 `ctx.effect` 注入并清理样式表 |
 | `index.js` | 宿主入口——只导出 `apply()`，布局修改全部在客户端模块 |
-| `cordis.patch.yml` | Bundle 补丁——插入 `widescreen-chat` 行 |
+| `cordis.patch.yml` | Bundle 补丁——插入 `dsh-widescreen-chat` 行 |
 | `locale/*.json` | 插件标题、描述与 detail 文档路径（中 / 英） |
 | `docs/DETAIL*.md` | 插件管理器显示的单图 detail 文档 |
 | `docs/screenshots/` | 安装前后对比截图 |
@@ -112,6 +112,10 @@ column × 1.0
 - 兼容范围限定为 DSH 0.3.x 且不低于 0.3.0-rc.4；已在桌面端 0.3.0-rc.4 验证。后续 DSH 版本中的宿主 CSS 自定义属性可能发生变化。
 
 ## 🆕 最近更新
+
+### v1.0.1 — 统一插件显示名
+
+- 所有面向用户的名称统一为 `dsh-widescreen-chat`：中英文插件管理器标题、安装与关闭指引、详情图替代文本以及 bundle 行 id。
 
 ### v1.0.0 — 首个公开版本
 

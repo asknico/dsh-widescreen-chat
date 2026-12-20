@@ -1,6 +1,6 @@
 {
   "name": "dsh-widescreen-chat",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A genuinely wider chat view for DeepSeek Harness — an out-of-the-box widescreen layout with no 920px ceiling, zero configuration, and one-switch fallback to the official width.",
   "type": "module",
   "repository": {

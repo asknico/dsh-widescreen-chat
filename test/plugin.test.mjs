@@ -44,7 +44,7 @@ function isListedInFiles(relative) {
 
 test('package.json declares the DSH bundle, its client entry and publishing metadata', () => {
   assert.equal(pkg.name, 'dsh-widescreen-chat')
-  assert.equal(pkg.version, '1.0.0')
+  assert.equal(pkg.version, '1.0.1')
   assert.equal(pkg.type, 'module')
   assert.equal(pkg.license, 'MIT')
   assert.equal(pkg.icon, './icon.svg')
@@ -131,7 +131,7 @@ test('every shipped runtime, metadata and documentation asset is covered by file
 test('bundle patch, client module and host entry share the package identity', async () => {
   const patch = read('cordis.patch.yml')
   const client = read('client.js')
-  assert.ok(patch.includes('id: widescreen-chat'))
+  assert.ok(patch.includes(`id: ${pkg.name}`))
   assert.ok(patch.includes(`name: '${pkg.name}'`))
   assert.ok(client.includes(`const PLUGIN_ID = '${pkg.name}'`))
   assert.equal((client.match(/__ModuleLoader__\.load\(/g) ?? []).length, 1)
@@ -208,11 +208,12 @@ test('client injects one owned style tag and removes it through ctx.effect clean
 })
 
 for (const [localeName, altFragment] of [
-  ['en', 'Widescreen chat in DSH Desktop'],
-  ['zh', '宽屏对话在 DSH 桌面端'],
+  ['en', 'dsh-widescreen-chat in DSH Desktop'],
+  ['zh', 'dsh-widescreen-chat 在 DSH 桌面端'],
 ]) {
   test(`locale/${localeName}.json describes the plugin and points at exactly one detail image`, () => {
     const { meta } = JSON.parse(read(`locale/${localeName}.json`))
+    assert.equal(meta.title, pkg.name, 'meta.title must be the exact package name in every locale')
     for (const key of ['title', 'description', 'detail']) {
       assert.equal(typeof meta[key], 'string', `meta.${key} must be a string`)
       assert.ok(meta[key].trim().length > 0, `meta.${key} must not be empty`)

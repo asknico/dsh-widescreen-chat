@@ -54,7 +54,7 @@ GitHub 仓库卡片、README 顶部与 `package.json` 的 `description` 使用�
 | GitHub About 描述（中英双语，直接复制） | 真正更宽的 DeepSeek Harness 对话页——开箱即用的宽屏布局，没有 920px 上限、无需配置，关闭插件即可恢复官方宽度 ｜ A genuinely wider chat view for DeepSeek Harness — an out-of-the-box widescreen layout with no 920px ceiling, zero configuration, and one-switch fallback to the official width. |
 | Topics | `dsh`、`deepseek`、`deepseek-harness`、`dsh-plugin`、`dsh-plugins`、`widescreen`、`chat`、`ui` |
 
-GitHub About 限 350 个字符，上表的中英双语描述共 246 个字符。修改定位或副标题时，请同步更新两份 README、`package.json`、本表与测试的期望文案，再运行 `npm test`。README 内的营销文案不替代包内 plugin 文案：`package.json` 的 `description` 面向 npm 与仓库，`locale/*.json` 仍面向插件管理器。
+GitHub About 限 350 个字符，上表的中英双语描述共 246 个字符。修改定位或副标题时，请同步更新两份 README、`package.json`、本表与测试的期望文案，再运行 `npm test`。README 内的营销文案不替代包内 plugin 文案：`package.json` 的 `description` 面向 npm 与仓库，`locale/*.json` 仍面向插件管理器。命名没有本地化例外：`locale/*.json` 的 `meta.title`、README 中的插件名、详情页替代文本以及各市场条目的展示名一律严格使用完整包名 `dsh-widescreen-chat`；不要写成 `Widescreen chat`、`宽屏对话`、`Dsh Widescreen Chat` 或带副标题的变体。
 
 ## 4. 提交到插件市场 / 索引
 
@@ -63,7 +63,7 @@ npm 包发布后，再按各市场当前的收录格式提交条目（索引仓�
 ```json
 {
   "name": "dsh-widescreen-chat",
-  "description": "Widescreen chat for DeepSeek Harness: the conversation column follows the window width with no 920px ceiling.",
+  "description": "A genuinely wider chat view for DeepSeek Harness — an out-of-the-box widescreen layout with no 920px ceiling, zero configuration, and one-switch fallback to the official width.",
   "version": "X.Y.Z",
   "npm": "dsh-widescreen-chat",
   "keywords": ["widescreen", "chat", "layout"]

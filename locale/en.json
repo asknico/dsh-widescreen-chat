@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Widescreen chat",
+    "title": "dsh-widescreen-chat",
     "description": "Lets the conversation column fill the width it is given: no 920px ceiling and no gutter of its own, so the transcript, composer and dock cards follow the window at every size. The only inset left is the scrollbar the column reserves for itself. Want a narrower or resizable column back? Turn the plugin off in Plugins; a width you dragged before is preserved and becomes active again. The drag strips beside the transcript are hidden because the column no longer needs manual resizing.",
     "detail": "docs/DETAIL.md"
   }

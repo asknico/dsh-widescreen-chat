@@ -25,7 +25,7 @@
   </p>
 </div>
 
-> **Want the old width back?** Turn **Widescreen chat** off on the **Plugins** page. A width you dragged before is kept and becomes active again.
+> **Want the old width back?** Turn **dsh-widescreen-chat** off on the **Plugins** page. A width you dragged before is kept and becomes active again.
 
 ## Before and after
 
@@ -57,7 +57,7 @@ Web / CLI profile:
 dsh plugin --profile web add dsh-widescreen-chat
 ```
 
-In DSH Desktop, install **Widescreen chat** from the **Plugins** page instead (the desktop profile is managed by the app). For another CLI profile, replace `web` with its name.
+In DSH Desktop, install **dsh-widescreen-chat** from the **Plugins** page instead (the desktop profile is managed by the app). For another CLI profile, replace `web` with its name.
 
 Refresh the page (`Ctrl+R`); if the transcript has not changed, fully restart the app — the host plugin row is loaded at startup.
 
@@ -89,7 +89,7 @@ The host also places two 10px drag-to-resize hit areas beside the transcript. Th
 | --- | --- |
 | `client.js` | Client entry — injects and removes the stylesheet through `ctx.effect` |
 | `index.js` | Host entry — only exports `apply()`; the client module owns the layout change |
-| `cordis.patch.yml` | Bundle patch that inserts the `widescreen-chat` row |
+| `cordis.patch.yml` | Bundle patch that inserts the `dsh-widescreen-chat` row |
 | `locale/*.json` | Plugin title, description and detail-document paths (en / zh) |
 | `docs/DETAIL*.md` | Single-image detail document shown by Plugin Manager |
 | `docs/screenshots/` | Before / after screenshots |
@@ -112,6 +112,10 @@ The host also places two 10px drag-to-resize hit areas beside the transcript. Th
 - Compatibility is scoped to DSH 0.3.x from 0.3.0-rc.4; tested on DSH Desktop 0.3.0-rc.4. Host CSS custom properties may change in a later DSH line.
 
 ## 🆕 What's new
+
+### v1.0.1 — One canonical plugin name
+
+- Every user-facing name now uses exactly `dsh-widescreen-chat`: plugin-manager titles in both locales, installation and off-switch instructions, detail-image alt text and the bundle row id.
 
 ### v1.0.0 — Initial public release
 
