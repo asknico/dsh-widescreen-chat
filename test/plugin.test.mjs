@@ -81,6 +81,19 @@ test('README titles, taglines and the GitHub About copy share one repository voi
   assert.ok(about.length <= 350, 'GitHub About copy must fit the field limit')
 })
 
+test('READMEs carry the DSH Plugin listing statement and the documented web install command', () => {
+  const statementEn =
+    'This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.'
+  const statementZh = '本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库并展示插件信息。'
+  const install = 'dsh plugin --profile web add dsh-widescreen-chat'
+
+  assert.ok(read('README.md').includes(statementEn), 'README.md must carry the English listing statement')
+  assert.ok(read('README_ZH.md').includes(statementZh), 'README_ZH.md must carry the Chinese listing statement')
+  for (const readme of ['README.md', 'README_ZH.md']) {
+    assert.ok(read(readme).includes(install), `${readme} must show the copyable web install command`)
+  }
+})
+
 test('every shipped runtime, metadata and documentation asset is covered by files', () => {
   const required = [
     'index.js',

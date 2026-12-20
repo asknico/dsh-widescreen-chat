@@ -51,10 +51,13 @@ Both screenshots show the same 1920×1048 DSH Desktop window.
 
 Requirements: **DSH 0.3.0-rc.4+ on the 0.3.x line** (verified on DSH Desktop 0.3.0-rc.4). Host CSS internals are not a stable public API, so a later host release may need a plugin update. Node.js 20+ is needed only for the optional tests.
 
+Web / CLI profile:
+
 ```sh
-# Replace <profile> with the profile you use, e.g. desktop or web
-dsh plugin --profile <profile> add dsh-widescreen-chat
+dsh plugin --profile web add dsh-widescreen-chat
 ```
+
+In DSH Desktop, install **Widescreen chat** from the **Plugins** page instead (the desktop profile is managed by the app). For another CLI profile, replace `web` with its name.
 
 Refresh the page (`Ctrl+R`); if the transcript has not changed, fully restart the app — the host plugin row is loaded at startup.
 
@@ -133,6 +136,10 @@ Pull requests should stay small and scoped to the width axis. If behaviour chang
 ## 📄 License
 
 [MIT](./LICENSE) © 2026 dsh-widescreen-chat contributors
+
+## Listing
+
+This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.
 
 <div align="center">
   <sub>Community plugin for <a href="https://github.com/deepseek-ai/deepseek-harness">DeepSeek Harness</a>, not an official DeepSeek product.</sub>

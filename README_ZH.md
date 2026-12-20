@@ -51,10 +51,13 @@
 
 要求：**DSH 0.3.x 系列，版本不低于 0.3.0-rc.4**（已在 DSH 桌面端 0.3.0-rc.4 验证）。宿主 CSS 内部变量不是稳定的公开 API，后续宿主版本可能需要插件适配。Node.js 20+ 仅用于可选的自动化测试。
 
+Web / CLI profile：
+
 ```sh
-# 把 <profile> 换成你实际使用的 profile 名，例如 desktop 或 web
-dsh plugin --profile <profile> add dsh-widescreen-chat
+dsh plugin --profile web add dsh-widescreen-chat
 ```
+
+在 DSH 桌面端，请在 **插件** 页安装 **宽屏对话**（桌面端 profile 由应用管理）。如果使用其他 CLI profile，把 `web` 换成对应名称即可。
 
 安装后**刷新页面**（`Ctrl+R`）；若正文没变化，完整重启一次应用——宿主插件行在启动时加载。
 
@@ -133,6 +136,10 @@ PR 应保持小而聚焦，只改动宽度这一条轴。行为变化请同步�
 ## 📄 许可证
 
 [MIT](./LICENSE) © 2026 dsh-widescreen-chat contributors
+
+## 收录声明
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库并展示插件信息。
 
 <div align="center">
   <sub>DeepSeek Harness 社区插件，并非 DeepSeek 官方产品。</sub>
